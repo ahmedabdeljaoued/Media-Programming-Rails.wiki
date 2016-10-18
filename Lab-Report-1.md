@@ -20,5 +20,3 @@ Setting up the development environment and making simple changes on the model, c
 
 no real problems happened.
 
-
-**by Ahmed Abdeljaoued**
